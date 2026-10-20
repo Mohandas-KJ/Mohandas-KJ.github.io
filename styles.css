@@ -1525,10 +1525,20 @@ h1 {
 
 .terminal-body {
   padding: 22px;
-  min-height: 250px;
+  height: 490px;
+  overflow-y: auto;
   color: rgba(255, 255, 255, 0.9);
   font-size: 0.88rem;
   line-height: 1.5;
+}
+
+.terminal-body::-webkit-scrollbar {
+  width: 4px;
+}
+
+.terminal-body::-webkit-scrollbar-thumb {
+  background: rgba(0, 212, 255, 0.2);
+  border-radius: 4px;
 }
 
 .terminal-line {
@@ -1718,6 +1728,7 @@ h1 {
   .terminal-body {
     padding: 16px;
     font-size: 0.8rem;
+    height: 470px;
   }
   .f1-car-wireframe {
     width: 240px;
